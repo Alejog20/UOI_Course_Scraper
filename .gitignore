@@ -1,0 +1,12 @@
+*.md
+!README.md
+
+# Ignore Python environment and cache
+__pycache__/
+.venv/
+venv/
+*.py[cod]
+
+# Ignore Scraper Output
+Output/
+*.xlsx
